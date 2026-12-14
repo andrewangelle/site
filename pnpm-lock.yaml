@@ -43,7 +43,7 @@ importers:
         version: 9.1.7
       jotai:
         specifier: ^2.13.0
-        version: 2.15.2(@babel/core@7.28.5)(@babel/template@7.29.7)(@types/react@19.2.7)(react@19.2.3)
+        version: 2.15.2(@babel/core@7.29.7)(@babel/template@7.29.7)(@types/react@19.2.7)(react@19.2.3)
       lint-staged:
         specifier: ^15.5.2
         version: 15.5.2
@@ -70,8 +70,8 @@ importers:
         specifier: ^2.1.3
         version: 2.3.8
       '@playwright/test':
-        specifier: ^1.54.2
-        version: 1.57.0
+        specifier: ^1.66.0
+        version: 1.66.0
       '@sentry/tanstackstart-react':
         specifier: ^10.50.0
         version: 10.50.0(react@19.2.3)(rollup@4.53.3)
@@ -101,7 +101,7 @@ importers:
         version: 15.15.0
       netlify-cli:
         specifier: ^17.38.1
-        version: 17.38.1(@types/node@24.10.1)(picomatch@4.0.4)(rollup@4.53.3)
+        version: 17.38.1(@types/node@24.10.1)(picomatch@4.0.7)(rollup@4.53.3)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -2092,9 +2092,9 @@ packages:
     resolution: {integrity: sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg==}
     engines: {node: '>=14'}
 
-  '@playwright/test@1.57.0':
-    resolution: {integrity: sha512-6TyEnHgd6SArQO8UO2OMTxshln3QMWBtPGrOCgs3wVEmQmwyuNtB10IZMfmYDE0riwNR1cu4q+pPcxMVtaG3TA==}
-    engines: {node: '>=18'}
+  '@playwright/test@1.66.0':
+    resolution: {integrity: sha512-P+EWb/ZNUIcVi5ohPAEZaNk1udV7Q+aW+AuQ4P2QKKOrU90AGjBL4TV0zZKNTON7KkEX6i7OQJisgwIqfozbAw==}
+    engines: {node: '>=20'}
     hasBin: true
 
   '@pnpm/config.env-replace@1.1.0':
@@ -4527,11 +4527,6 @@ packages:
   fs.realpath@1.0.0:
     resolution: {integrity: sha512-OO0pH2lK6a0hZnAdau5ItzHPI6pUlvI7jMVnxUQRtw4owF2wk8lOSabtGDCTP4Ggrg2MbGnWO9X8K1t4+fGMDw==}
 
-  fsevents@2.3.2:
-    resolution: {integrity: sha512-xiqMQR4xAeHTuB9uWm+fFRcIOgKBMiOBP+eXiyT7jsgVCq1bkVygt00oASowB7EdtpOHaaPgKt812P9ab+DDKA==}
-    engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
-    os: [darwin]
-
   fsevents@2.3.3:
     resolution: {integrity: sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==}
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
@@ -6155,14 +6150,14 @@ packages:
   pkg-types@1.3.1:
     resolution: {integrity: sha512-/Jm5M4RvtBFVkKWRu2BLUTNP8/M2a+UwuAX+ae4770q1qVGtfjG+WTCupoZixokjmHiry8uI+dlY8KXYV5HVVQ==}
 
-  playwright-core@1.57.0:
-    resolution: {integrity: sha512-agTcKlMw/mjBWOnD6kFZttAAGHgi/Nw0CZ2o6JqWSbMlI219lAFLZZCyqByTsvVAJq5XA5H8cA6PrvBRpBWEuQ==}
-    engines: {node: '>=18'}
+  playwright-core@1.66.0:
+    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
+    engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.57.0:
-    resolution: {integrity: sha512-ilYQj1s8sr2ppEJ2YVadYBN0Mb3mdo9J0wQ+UuDhzYqURwSoW4n1Xs5vs7ORwgDGmyEh33tRMeS8KhdkMoLXQw==}
-    engines: {node: '>=18'}
+  playwright@1.66.0:
+    resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
+    engines: {node: '>=20'}
     hasBin: true
 
   postcss-value-parser@4.2.0:
@@ -8454,7 +8449,7 @@ snapshots:
       yaml: 2.8.2
       yargs: 17.7.2
 
-  '@netlify/build@29.58.0(@opentelemetry/api@1.8.0)(@types/node@24.10.1)(picomatch@4.0.4)(rollup@4.53.3)':
+  '@netlify/build@29.58.0(@opentelemetry/api@1.8.0)(@types/node@24.10.1)(picomatch@4.0.7)(rollup@4.53.3)':
     dependencies:
       '@bugsnag/js': 7.25.0
       '@netlify/blobs': 7.4.0
@@ -8474,7 +8469,7 @@ snapshots:
       chalk: 5.3.0
       clean-stack: 4.2.0
       execa: 6.1.0
-      fdir: 6.5.0(picomatch@4.0.4)
+      fdir: 6.5.0(picomatch@4.0.7)
       figures: 5.0.0
       filter-obj: 5.1.0
       got: 12.6.1
@@ -9615,9 +9610,9 @@ snapshots:
   '@pkgjs/parseargs@0.11.0':
     optional: true
 
-  '@playwright/test@1.57.0':
+  '@playwright/test@1.66.0':
     dependencies:
-      playwright: 1.57.0
+      playwright: 1.66.0
 
   '@pnpm/config.env-replace@1.1.0': {}
 
@@ -12343,9 +12338,6 @@ snapshots:
 
   fs.realpath@1.0.0: {}
 
-  fsevents@2.3.2:
-    optional: true
-
   fsevents@2.3.3:
     optional: true
 
@@ -12943,9 +12935,9 @@ snapshots:
 
   jiti@2.7.0: {}
 
-  jotai@2.15.2(@babel/core@7.28.5)(@babel/template@7.29.7)(@types/react@19.2.7)(react@19.2.3):
+  jotai@2.15.2(@babel/core@7.29.7)(@babel/template@7.29.7)(@types/react@19.2.7)(react@19.2.3):
     optionalDependencies:
-      '@babel/core': 7.28.5
+      '@babel/core': 7.29.7
       '@babel/template': 7.29.7
       '@types/react': 19.2.7
       react: 19.2.3
@@ -13501,12 +13493,12 @@ snapshots:
 
   nested-error-stacks@2.1.1: {}
 
-  netlify-cli@17.38.1(@types/node@24.10.1)(picomatch@4.0.4)(rollup@4.53.3):
+  netlify-cli@17.38.1(@types/node@24.10.1)(picomatch@4.0.7)(rollup@4.53.3):
     dependencies:
       '@bugsnag/js': 7.25.0
       '@fastify/static': 7.0.4
       '@netlify/blobs': 8.1.0
-      '@netlify/build': 29.58.0(@opentelemetry/api@1.8.0)(@types/node@24.10.1)(picomatch@4.0.4)(rollup@4.53.3)
+      '@netlify/build': 29.58.0(@opentelemetry/api@1.8.0)(@types/node@24.10.1)(picomatch@4.0.7)(rollup@4.53.3)
       '@netlify/build-info': 7.17.0
       '@netlify/config': 20.21.0
       '@netlify/edge-bundler': 12.3.1(rollup@4.53.3)(supports-color@9.4.0)
@@ -14057,13 +14049,11 @@ snapshots:
       mlly: 1.8.0
       pathe: 2.0.3
 
-  playwright-core@1.57.0: {}
+  playwright-core@1.66.0: {}
 
-  playwright@1.57.0:
+  playwright@1.66.0:
     dependencies:
-      playwright-core: 1.57.0
-    optionalDependencies:
-      fsevents: 2.3.2
+      playwright-core: 1.66.0
 
   postcss-value-parser@4.2.0: {}
 
